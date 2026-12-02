@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Gift Finder: gifts for car people, picked for you</title>
+<meta name="description" content="Car Gift Finder helps people who aren't into cars find the right gift for a car enthusiast. Tell us about their car, their interests and your budget, and get personalized picks from a hand-curated catalog.">
+<style>
+  :root {
+    --ink: #16181d; --muted: #5b6270; --line: #e4e6ea; --bg: #fbfaf8;
+    --accent: #c8102e; --accent-ink: #ffffff; --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: var(--ink); background: var(--bg); line-height: 1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-weight: 800; letter-spacing: -0.02em; font-size: 1.15rem; }
+  .logo span { color: var(--accent); }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+  nav a:hover { color: var(--ink); }
+  .hero { padding: 72px 0 56px; }
+  @media (max-width: 560px) { nav { display: none; } .hero { padding: 48px 0 40px; } }
+  h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 18px; }
+  .lede { font-size: 1.2rem; color: var(--muted); max-width: 640px; margin: 0 0 32px; }
+  .btn { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none;
+         font-weight: 700; padding: 14px 26px; border-radius: 10px; font-size: 1.05rem; }
+  .btn:hover { filter: brightness(0.92); }
+  .note { font-size: 0.9rem; color: var(--muted); margin-top: 12px; }
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 20px; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .card b { display: block; margin-bottom: 6px; }
+  .num { display: inline-block; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: #fff;
+         text-align: center; line-height: 28px; font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; }
+  ul.tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  ul.tags li { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 14px; font-size: 0.95rem; }
+  p { margin: 0 0 14px; }
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  footer p { margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">Car Gift <span>Finder</span></div>
+    <nav><a href="#how">How it works</a><a href="#about">About</a><a href="#disclosure">Disclosure</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero"><div class="wrap">
+    <h1>The right gift for the car person in your life.</h1>
+    <p class="lede">No car knowledge needed. Tell us about their car (or their dream car), what they're into and your budget, and we'll suggest gifts they'll actually love.</p>
+    <a class="btn" href="https://car-gift-finder.streamlit.app/">Find a gift →</a>
+    <p class="note">Free to use. Takes about a minute.</p>
+  </div></div>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="card"><span class="num">1</span><b>Tell us about them</b>Who it's for, their age, and the car they drive or dream about. "Not sure" is always an option.</div>
+        <div class="card"><span class="num">2</span><b>Pick their interests</b>Track days, off-road, working on their own car, collecting, sim racing, road trips and more.</div>
+        <div class="card"><span class="num">3</span><b>Get personal picks</b>Our AI picks from a hand-curated catalog and explains why each gift fits them, with a link to buy.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>What you'll find</h2>
+      <p>About 1,200 hand-picked gifts, chosen to match specific cars and generations, not just brands. Most come from independent makers on Etsy, alongside model kits, LEGO sets and driving experiences.</p>
+      <ul class="tags">
+        <li>Posters &amp; wall art</li><li>Metal car silhouettes</li><li>Personalized prints</li><li>Key holders</li>
+        <li>Keychains &amp; pins</li><li>Stickers</li><li>Mugs</li><li>Model kits &amp; LEGO</li>
+        <li>Garage tools</li><li>Driving experiences</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>Car Gift Finder started from a simple problem: car enthusiasts are hard to shop for if you're not one. Generic "gifts for car lovers" lists don't know the difference between a 1991 Miata and a 2019 one, but the person you're buying for definitely does.</p>
+      <p>So we built a small, independent gift finder: a catalog curated by a car enthusiast, matched to the exact car and interests of the person you're shopping for.</p>
+      <p>Your answers are used only to generate your recommendations. They're processed by our AI provider (OpenAI) and we don't store them.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="disclosure">
+  <div class="wrap">
+    <p><b>Affiliate disclosure:</b> some links on Car Gift Finder are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. It never changes which gifts we recommend.</p>
+    <p>Prices shown are approximate; check the retailer for the current price. Car brand and model names are used only to describe products and belong to their respective owners. Car Gift Finder isn't affiliated with any car manufacturer.</p>
+    <p>© 2026 Car Gift Finder</p>
+  </div>
+</footer>
+</body>
+</html>
